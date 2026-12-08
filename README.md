@@ -1,4 +1,4 @@
-# 🍓Headache Tracker🍓
+# goldenw1tch's Headache Tracker
 
 ![Headache Tracker Banner](./frontend/src/assets/readme-banner.png)
 
