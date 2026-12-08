@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-strawberry-bg: #F9F6F0;
+  --color-strawberry-primary: #C2185B;
+  --color-pain-low: #81C784;
+  --color-pain-mid: #FFB74D;
+  --color-pain-high: #E57373;
+  --color-text-dark: #3E2723;
+}
+
+body {
+  background-color: var(--color-strawberry-bg);
+  color: var(--color-text-dark);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* ===== ФОНОВЫЕ ОБЛАКА (нежные, пастельные) ===== */
+@keyframes floatCloudsBg {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, -30px) scale(1.1); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.bg-cloud {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(60px); /* Вернул больше размытия для мягкости */
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.4; /* Сделал их более прозрачными */
+}
+
+/* Пастельное малиновое облако (осветленное) */
+.bg-cloud-1 {
+  width: 500px; height: 500px;
+  top: -150px; left: -150px;
+  background: #F8BBD0; /* Нежно-розовый вместо яркого малинового */
+  animation: floatCloudsBg 20s ease-in-out infinite;
+}
+
+/* Пастельное розовое облако */
+.bg-cloud-2 {
+  width: 450px; height: 450px;
+  bottom: -100px; right: -100px;
+  background: #FCE4EC; /* Очень светлый розовый */
+  animation: floatCloudsBg 25s ease-in-out infinite reverse;
+}
+
+/* Пастельное желтое облако */
+.bg-cloud-3 {
+  width: 400px; height: 400px;
+  top: 40%; left: 30%;
+  background: #FFF9C4; /* Нежно-желтый */
+  animation: floatCloudsBg 30s ease-in-out infinite;
+}
+
+/* Контент поверх облаков */
+header, main {
+  position: relative;
+  z-index: 10;
+}
