@@ -39,7 +39,7 @@
 ## Как запустить
 
 1. Убедитесь, что установлен Docker Desktop. Клонируйте репозиторий:
-   - git clone https://github.com/goldenwitch/headache-tracker.git
+   - git clone https://github.com/goldenw1tch/headache-tracker.git
    - cd headache-tracker
 3. В корне проекта создайте файл `.env` на основе `.env.example` и заполните своими данными (пользователь, пароль и имя базы данных).
 4. Запустите проект командой:
